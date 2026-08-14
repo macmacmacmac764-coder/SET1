@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp"
+        android:layoutDirection="rtl">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ReGain"
+            android:textColor="@color/text"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:gravity="right"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Focus Mode"
+            android:textColor="@color/muted"
+            android:textSize="15sp"
+            android:layout_marginTop="2dp"
+            android:gravity="right"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Focus Mode خاموش است"
+                android:textColor="@color/text"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="right"/>
+
+            <TextView
+                android:id="@+id/timerText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:textColor="@color/accent"
+                android:textSize="42sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="14dp"/>
+
+            <Button
+                android:id="@+id/toggleFocus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="شروع Focus Mode"
+                android:textColor="@color/bg"
+                android:textSize="16sp"
+                android:background="@drawable/bg_primary"
+                android:layout_marginTop="12dp"/>
+
+            <Button
+                android:id="@+id/accessibilityButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="فعال‌سازی دسترسی Focus Mode"
+                android:textColor="@color/text"
+                android:background="@drawable/bg_button"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="اپ‌های مجاز هنگام Focus"
+                android:textColor="@color/text"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:gravity="right"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تماس، پیامک و دوربین به‌صورت پیش‌فرض مجازند. هر اپ دیگری را که لازم داری می‌توانی اضافه کنی."
+                android:textColor="@color/muted"
+                android:textSize="14sp"
+                android:gravity="right"
+                android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/pickApps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="انتخاب اپ‌های بیشتر"
+                android:textColor="@color/text"
+                android:background="@drawable/bg_button"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:id="@+id/selectedApps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="هیچ اپ اضافه‌ای انتخاب نشده"
+                android:textColor="@color/muted"
+                android:textSize="14sp"
+                android:gravity="right"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="همه امکانات این نسخه رایگان است."
+            android:textColor="@color/accent"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
